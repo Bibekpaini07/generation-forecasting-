@@ -1,0 +1,9 @@
+# Verified environment versions for LSTM & Transformer training (Python 3.11)
+tensorflow==2.22.1
+keras==3.16.0
+numpy==2.4.6
+pandas==3.1.2
+scikit-learn==1.9.1
+joblib==1.6.0
+matplotlib==3.11.2
+scipy==1.17.1

@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.kilo/
+
+# Generated model artifacts and caches
+outputs/
+*.keras
+*.joblib
+*.h5
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
